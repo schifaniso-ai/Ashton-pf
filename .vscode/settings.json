@@ -1,0 +1,9 @@
+{
+    "diffEditor.experimental.useTrueInlineView": true,
+    "editor.inlineCompletionsAccessibilityVerbose": true,
+    "editor.inlineSuggest.edits.showCollapsed": true,
+    "editor.inlineSuggest.suppressSuggestions": true,
+    "kilo-code.new.autocomplete.enableSmartInlineTaskKeybinding": true,
+    "errorLens.fontStyleItalic": true,
+    "github.copilot.completions.chat.enabled": true
+}
